@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    background: #f8fafc;
+    color: #0f172a;
+    font-family: "Manrope", sans-serif;
+  }
+
+  html.dark body {
+    background: #020617;
+    color: #f8fafc;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  ::selection {
+    background: rgba(34, 211, 238, 0.3);
+    color: #f8fafc;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .section-label {
+    @apply text-sm font-medium uppercase tracking-[0.35em] text-cyan-600 dark:text-cyan-300;
+  }
+
+  .section-title {
+    @apply mt-4 text-3xl font-semibold text-slate-950 dark:text-white sm:text-4xl;
+  }
+}
